@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Descubre tecnología para tu día a día en TecnoNova.">
+  <title>TecnoNova | Tecnología para todos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="styles/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark site-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand" href="#inicio"><span class="brand-mark">T</span>tecno<span>nova</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavigation">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#inicio"><i class="bi bi-house-door-fill nav-icon" aria-hidden="true"></i>Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#productos"><i class="bi bi-grid-3x3-gap-fill nav-icon" aria-hidden="true"></i>Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ofertas"><i class="bi bi-tags-fill nav-icon" aria-hidden="true"></i>Ofertas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#preguntas"><i class="bi bi-question-circle-fill nav-icon" aria-hidden="true"></i>Preguntas</a></li>
+          <li class="nav-item"><a class="nav-link" href="mailto:hola@tecnonova.com"><i class="bi bi-envelope-fill nav-icon" aria-hidden="true"></i>Contacto</a></li>
+          <li class="nav-item"><a class="btn btn-nav ms-lg-2" href="#productos"><i class="bi bi-bag-check" aria-hidden="true"></i> Explorar tienda <i class="bi bi-arrow-right" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero-section" id="inicio">
+      <div class="container">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> TECNOLOGÍA QUE TE MUEVE</span>
+          <h1>Lo próximo<br>en <span>tu mundo.</span></h1>
+          <p>Encuentra esos gadgets que hacen cada día más simple, creativo y conectado.</p>
+          <a class="btn btn-primary-custom" href="#productos">Descubre productos <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+        </div>
+
+        <div id="productCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel" aria-label="Productos destacados">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Producto destacado 1"></button>
+            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1" aria-label="Producto destacado 2"></button>
+            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2" aria-label="Producto destacado 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" class="d-block w-100" alt="Audífonos inalámbricos negros">
+              <div class="carousel-caption">
+                <span class="slide-kicker">AUDIO INMERSIVO</span>
+                <h2>Escucha cada detalle.</h2>
+                <p>Audífonos Nova Pro</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" class="d-block w-100" alt="Reloj inteligente con correa oscura">
+              <div class="carousel-caption">
+                <span class="slide-kicker">A TU RITMO</span>
+                <h2>Tu día, bajo control.</h2>
+                <p>Smartwatch Pulse</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="Imagen/Camara%20instantanea.png" class="d-block w-100 hero-image-contain" alt="Cámara digital Sony Alpha a7 III">
+              <div class="carousel-caption">
+                <span class="slide-kicker">CAPTURA EL MOMENTO</span>
+                <h2>Ideas en primer plano.</h2>
+                <p>Cámara Sony Alpha a7 III</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev" aria-label="Anterior">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next" aria-label="Siguiente">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="hero-footnote"><span>01 — 03</span><span class="footnote-line"></span><span>SELECCIÓN DE LA SEMANA</span></div>
+      </div>
+    </section>
+
+    <section class="promo-wrap container" id="ofertas" aria-label="Promoción">
+      <div class="alert promo-alert d-flex align-items-center justify-content-between flex-wrap gap-3 mb-0" role="alert">
+        <div><i class="bi bi-stars promo-icon" aria-hidden="true"></i><strong>Semana TecnoNova:</strong> envío gratis en compras mayores a $500.000.</div>
+        <a href="#productos" class="promo-link">Ver ofertas <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section class="products-section section-space" id="productos">
+      <div class="container">
+        <div class="section-heading d-flex justify-content-between align-items-end flex-wrap gap-3">
+          <div>
+            <span class="eyebrow">SELECCIÓN PARA TI</span>
+            <h2>Favoritos de la tienda<span>.</span></h2>
+          </div>
+          <p>Tecnología con diseño, pensada para acompañarte.</p>
+        </div>
+
+        <div class="row g-4 product-grid">
+          <div class="col-md-6 col-lg-4">
+            <article class="card product-card h-100">
+              <div class="product-image-wrap">
+                <span class="badge product-badge"><i class="bi bi-stars" aria-hidden="true"></i> Nuevo</span>
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" class="card-img-top" alt="Audífonos Nova Pro">
+              </div>
+              <div class="card-body">
+                <p class="product-category"><i class="bi bi-headphones" aria-hidden="true"></i>AUDIO · INALÁMBRICO</p>
+                <h3 class="card-title">Audífonos Nova Pro</h3>
+                <p class="card-text">Sonido envolvente y comodidad para acompañar cada momento.</p>
+                <div class="product-bottom">
+                  <div><span class="price">$130.000</span><span class="old-price">$180.000</span></div>
+                  <button class="btn btn-buy product-details" type="button" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Audífonos Nova Pro" data-price="$130.000" data-description="Disfruta sonido envolvente, cancelación de ruido y hasta 30 horas de batería. Incluyen estuche de carga y conexión Bluetooth." data-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&amp;fit=crop&amp;w=900&amp;q=85">Comprar <i class="bi bi-cart-plus" aria-hidden="true"></i></button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card product-card h-100">
+              <div class="product-image-wrap">
+                <span class="badge product-badge badge-sale"><i class="bi bi-tag-fill" aria-hidden="true"></i> Oferta</span>
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&amp;fit=crop&amp;w=900&amp;q=85" class="card-img-top" alt="Reloj inteligente Pulse">
+              </div>
+              <div class="card-body">
+                <p class="product-category"><i class="bi bi-activity" aria-hidden="true"></i>WEARABLES · SALUD</p>
+                <h3 class="card-title">Smartwatch Pulse</h3>
+                <p class="card-text">Conoce tu ritmo, monitorea tu actividad y sigue conectado.</p>
+                <div class="product-bottom">
+                  <div><span class="price">$300.000</span><span class="old-price">$800.000</span></div>
+                  <button class="btn btn-buy product-details" type="button" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Smartwatch Pulse" data-price="$300.000" data-description="Monitorea tu actividad, sueño y frecuencia cardiaca desde una pantalla brillante. Resistente al agua y compatible con iOS y Android." data-image="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&amp;fit=crop&amp;w=900&amp;q=85">Comprar <i class="bi bi-cart-plus" aria-hidden="true"></i></button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card product-card h-100">
+              <div class="product-image-wrap">
+                <span class="badge product-badge"><i class="bi bi-stars" aria-hidden="true"></i> Nuevo</span>
+                <img src="Imagen/Camara%20instantanea.png" class="card-img-top product-image-contain" alt="Cámara digital Sony Alpha a7 III">
+              </div>
+              <div class="card-body">
+                <p class="product-category"><i class="bi bi-camera" aria-hidden="true"></i>FOTOGRAFÍA · CREATIVIDAD</p>
+                <h3 class="card-title">Cámara Sony Alpha a7 III</h3>
+                <p class="card-text">Captura fotografías y video con gran detalle con esta cámara mirrorless.</p>
+                <div class="product-bottom">
+                  <div><span class="price">$2.399.000</span><span class="old-price">$3.999.000</span></div>
+                  <button class="btn btn-buy product-details" type="button" data-bs-toggle="modal" data-bs-target="#productModal" data-name="Cámara Sony Alpha a7 III" data-price="$2.399.000" data-description="Cámara mirrorless Sony Alpha a7 III, diseñada para capturar fotografías y video con gran detalle. Consulta las especificaciones del fabricante para conocer sus características completas." data-image="Imagen/Camara%20instantanea.png" data-image-fit="contain" data-image-alt="Cámara digital Sony Alpha a7 III">Comprar <i class="bi bi-cart-plus" aria-hidden="true"></i></button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section section-space" id="contacto" aria-labelledby="preguntas">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="eyebrow">¿TE AYUDAMOS?</span>
+          <h2 id="preguntas">Preguntas<br>frecuentes<span>.</span></h2>
+          <p>Encuentra respuestas rápidas sobre tu compra. ¿Necesitas más ayuda? <a href="mailto:hola@tecnonova.com"><i class="bi bi-envelope" aria-hidden="true"></i> Escríbenos.</a></p>
+        </div>
+        <div class="accordion faq-accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">¿Cuánto tarda en llegar mi pedido?</button>
+            </h3>
+            <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Enviamos a todo el país. El tiempo estimado es de 2 a 5 días hábiles, según tu ubicación. Te compartiremos el número de seguimiento al confirmar tu compra.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">¿Qué métodos de pago aceptan?</button>
+            </h3>
+            <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Aceptamos tarjetas de crédito y débito, además de transferencia bancaria. Todas las transacciones se procesan de forma segura.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">¿Puedo devolver o cambiar un producto?</button>
+            </h3>
+            <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Sí. Puedes solicitar un cambio o devolución dentro de los primeros 30 días después de recibir tu pedido, siempre que el producto esté en su empaque original.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <a class="navbar-brand brand" href="#inicio"><span class="brand-mark">T</span>tecno<span>nova</span></a>
+      <nav class="footer-navigation" aria-label="Navegación del pie de página">
+        <a href="#productos"><i class="bi bi-grid-3x3-gap" aria-hidden="true"></i> Productos</a>
+        <a href="#ofertas"><i class="bi bi-tags" aria-hidden="true"></i> Ofertas</a>
+        <a href="#preguntas"><i class="bi bi-question-circle" aria-hidden="true"></i> Ayuda</a>
+      </nav>
+      <a class="footer-contact" href="mailto:hola@tecnonova.com"><i class="bi bi-envelope" aria-hidden="true"></i> hola@tecnonova.com</a>
+      <p class="footer-copyright mb-0">Tecnología para todos. © <span id="currentYear"></span> TecnoNova</p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content product-modal">
+        <button type="button" class="btn-close modal-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        <img id="modalProductImage" class="modal-product-image" src="" alt="">
+        <div class="modal-body">
+          <p class="product-category mb-2">DETALLES DEL PRODUCTO</p>
+          <h2 class="modal-title" id="productModalTitle"></h2>
+          <p id="modalProductDescription" class="modal-description"></p>
+          <div class="modal-purchase">
+            <span class="price" id="modalProductPrice"></span>
+            <button type="button" class="btn btn-primary-custom" data-bs-dismiss="modal">¡Lo quiero! <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="modal-note">Compra segura · Garantía incluida</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
